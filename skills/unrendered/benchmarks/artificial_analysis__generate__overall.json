@@ -4,342 +4,348 @@
   "category": "overall",
   "rank": "primary",
   "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "rows": [
     {
       "name": "GPT Image 2.6 Sunburst (max)",
-      "elo": 1265.79,
+      "elo": 1265.07,
       "ci": 14.0,
       "vendor": null
     },
     {
       "name": "GPT Image 2.5 Sunburst (max)",
-      "elo": 1229.64,
+      "elo": 1227.98,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "GPT Image 2.6 Flare (max)",
-      "elo": 1227.18,
+      "elo": 1227.0,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "MAI-Image-2.7",
-      "elo": 1216.32,
-      "ci": 14.0,
+      "elo": 1214.27,
+      "ci": 13.0,
       "vendor": null
     },
     {
       "name": "GPT Image 2.5 Flare (max)",
-      "elo": 1212.08,
+      "elo": 1211.79,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "GPT Image 2 (high)",
-      "elo": 1197.24,
+      "elo": 1196.93,
       "ci": 11.0,
       "vendor": null
     },
     {
+      "name": "FLUX 3.1 Image (Quality)",
+      "elo": 1184.67,
+      "ci": 12.0,
+      "vendor": null
+    },
+    {
+      "name": "FLUX 3.1 Image (Fast)",
+      "elo": 1183.25,
+      "ci": 12.0,
+      "vendor": null
+    },
+    {
       "name": "Kling Image 4.0",
-      "elo": 1180.58,
+      "elo": 1178.51,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "Nano Banana 2.1",
-      "elo": 1173.61,
+      "elo": 1172.82,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Grok Imagine Image 2.0",
-      "elo": 1168.7,
+      "elo": 1167.77,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "MAI-Image-2.6",
-      "elo": 1166.42,
+      "elo": 1166.39,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "MAI-Image-2.7-Flash",
-      "elo": 1160.52,
+      "elo": 1160.8,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "Canva Craft",
-      "elo": 1156.88,
+      "elo": 1153.86,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "Nano Banana 2 (Gemini 3.1 Flash Image)",
-      "elo": 1144.72,
+      "elo": 1144.81,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "Seedream 5.5",
-      "elo": 1134.05,
+      "elo": 1132.82,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "Muse Image",
-      "elo": 1127.12,
+      "elo": 1126.17,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "GPT Image 1.5 (high)",
-      "elo": 1125.29,
+      "elo": 1122.99,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "MAI-Image-2.6-Flash",
-      "elo": 1123.78,
+      "elo": 1122.83,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "MAI-Image-2.5",
-      "elo": 1117.16,
+      "elo": 1117.09,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "Nano Banana Pro (Gemini 3 Pro Image)",
-      "elo": 1116.84,
+      "elo": 1115.61,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "MAI-Image-2.5-Pro",
-      "elo": 1116.11,
+      "elo": 1115.5,
       "ci": 9.0,
       "vendor": null
     },
     {
       "name": "FLUX 3 Image",
-      "elo": 1115.22,
+      "elo": 1113.91,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
-      "elo": 1110.45,
+      "elo": 1109.57,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "Seedream 5.0 Pro",
-      "elo": 1103.31,
+      "elo": 1102.77,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "Ming-Image-0.2-Design",
-      "elo": 1095.15,
+      "elo": 1093.54,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "Qwen-Image-3.0-Pro",
-      "elo": 1093.48,
+      "elo": 1091.39,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Qwen-Image-3.0",
-      "elo": 1075.01,
+      "elo": 1076.67,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "H3-Image Highspeed",
-      "elo": 1070.62,
-      "ci": 14.0,
+      "elo": 1069.35,
+      "ci": 13.0,
       "vendor": null
     },
     {
       "name": "H3-Image",
-      "elo": 1066.62,
+      "elo": 1066.23,
       "ci": 14.0,
       "vendor": null
     },
     {
       "name": "Qwen-Image-2.1-Pro",
-      "elo": 1059.62,
+      "elo": 1057.75,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "grok-imagine-image-quality",
-      "elo": 1049.84,
+      "elo": 1050.34,
       "ci": 9.0,
       "vendor": null
     },
     {
       "name": "Qwen-Image-2.1",
-      "elo": 1048.54,
+      "elo": 1047.2,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "FLUX 3 Image Klein",
-      "elo": 1040.17,
+      "elo": 1038.02,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Fibo 2.0",
-      "elo": 1036.71,
+      "elo": 1037.61,
+      "ci": 11.0,
+      "vendor": null
+    },
+    {
+      "name": "MAI-Image-2.5-Flash",
+      "elo": 1035.51,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Krea 2 Large",
-      "elo": 1035.58,
+      "elo": 1035.35,
       "ci": 9.0,
       "vendor": null
     },
     {
-      "name": "MAI-Image-2.5-Flash",
-      "elo": 1035.02,
-      "ci": 11.0,
-      "vendor": null
-    },
-    {
       "name": "Qwen Image 2.0 Pro (2026-04-22)",
-      "elo": 1032.71,
+      "elo": 1032.25,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Seedream 4.5",
-      "elo": 1030.36,
-      "ci": 11.0,
-      "vendor": null
-    },
-    {
-      "name": "FLUX.2 [flex]",
-      "elo": 1026.62,
-      "ci": 11.0,
-      "vendor": null
-    },
-    {
-      "name": "Recraft V4.1 Utility",
-      "elo": 1026.01,
-      "ci": 10.0,
-      "vendor": null
-    },
-    {
-      "name": "Ideogram 4.0 (Quality)",
-      "elo": 1025.94,
-      "ci": 10.0,
-      "vendor": null
-    },
-    {
-      "name": "Qwen-Image-2.1-Turbo",
-      "elo": 1025.9,
-      "ci": 12.0,
-      "vendor": null
-    },
-    {
-      "name": "Wan 2.6 Image",
-      "elo": 1025.76,
+      "elo": 1030.43,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Luma UNI 1 Max",
-      "elo": 1025.63,
+      "elo": 1025.66,
       "ci": 11.0,
       "vendor": null
     },
     {
+      "name": "Wan 2.6 Image",
+      "elo": 1025.66,
+      "ci": 11.0,
+      "vendor": null
+    },
+    {
+      "name": "FLUX.2 [flex]",
+      "elo": 1025.55,
+      "ci": 11.0,
+      "vendor": null
+    },
+    {
+      "name": "Recraft V4.1 Utility",
+      "elo": 1025.2,
+      "ci": 10.0,
+      "vendor": null
+    },
+    {
+      "name": "Qwen-Image-2.1-Turbo",
+      "elo": 1024.28,
+      "ci": 11.0,
+      "vendor": null
+    },
+    {
+      "name": "Ideogram 4.0 (Quality)",
+      "elo": 1023.94,
+      "ci": 10.0,
+      "vendor": null
+    },
+    {
       "name": "grok-imagine-image",
-      "elo": 1023.87,
-      "ci": 10.999999999999886,
+      "elo": 1021.93,
+      "ci": 11.000000000000114,
       "vendor": null
     },
     {
       "name": "FLUX.2 [max]",
-      "elo": 1021.51,
+      "elo": 1020.3,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "HiDream-O1-Image-1.5",
-      "elo": 1021.2,
+      "elo": 1020.21,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "Recraft V4.1 Utility Pro",
-      "elo": 1020.63,
+      "elo": 1019.91,
       "ci": 9.000000000000114,
       "vendor": null
     },
     {
       "name": "Krea 2 Medium Turbo",
-      "elo": 1020.16,
-      "ci": 11.000000000000114,
-      "vendor": null
-    },
-    {
-      "name": "GPT Image 1 (high)",
-      "elo": 1018.55,
+      "elo": 1018.45,
       "ci": 11.0,
       "vendor": null
     },
     {
+      "name": "GPT Image 1 (high)",
+      "elo": 1018.11,
+      "ci": 10.999999999999886,
+      "vendor": null
+    },
+    {
       "name": "Seedream 5.0 Lite",
-      "elo": 1018.52,
+      "elo": 1017.76,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Wan2.6 Text to Image",
-      "elo": 1017.1,
-      "ci": 10.999999999999886,
+      "elo": 1015.71,
+      "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Ideogram 4.5 (High)",
-      "elo": 1016.7,
-      "ci": 13.0,
+      "elo": 1015.41,
+      "ci": 13.000000000000114,
       "vendor": null
     },
     {
       "name": "Krea 2 Medium",
-      "elo": 1013.61,
+      "elo": 1012.1,
       "ci": 9.0,
       "vendor": null
     },
     {
       "name": "FLUX.2 [pro]",
-      "elo": 1003.65,
+      "elo": 1003.29,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "Ideogram 4.0",
-      "elo": 1003.31,
+      "elo": 1001.8,
       "ci": 10.0,
-      "vendor": null
-    },
-    {
-      "name": "Ming-Image-0.1-Design",
-      "elo": 1000.96,
-      "ci": 9.0,
       "vendor": null
     },
     {
@@ -349,369 +355,375 @@
       "vendor": null
     },
     {
-      "name": "Luma UNI 1",
-      "elo": 997.84,
-      "ci": 11.0,
-      "vendor": null
-    },
-    {
-      "name": "FLUX.2 [dev] Turbo",
-      "elo": 996.89,
-      "ci": 11.0,
-      "vendor": null
-    },
-    {
-      "name": "P-Image-Ideogram (High)",
-      "elo": 996.75,
-      "ci": 13.0,
-      "vendor": null
-    },
-    {
-      "name": "Cosmos3-Super-Text2Image (agentic)",
-      "elo": 996.67,
+      "name": "Ming-Image-0.1-Design",
+      "elo": 999.64,
       "ci": 9.0,
       "vendor": null
     },
     {
+      "name": "FLUX.2 [dev] Turbo",
+      "elo": 997.74,
+      "ci": 11.0,
+      "vendor": null
+    },
+    {
+      "name": "Cosmos3-Super-Text2Image (agentic)",
+      "elo": 996.57,
+      "ci": 9.0,
+      "vendor": null
+    },
+    {
+      "name": "Luma UNI 1",
+      "elo": 996.33,
+      "ci": 11.0,
+      "vendor": null
+    },
+    {
       "name": "P-Image-Ideogram (Very High)",
-      "elo": 994.55,
-      "ci": 14.0,
+      "elo": 994.35,
+      "ci": 13.0,
+      "vendor": null
+    },
+    {
+      "name": "P-Image-Ideogram (High)",
+      "elo": 993.69,
+      "ci": 13.0,
       "vendor": null
     },
     {
       "name": "HunyuanImage 3.0 (Tencent Cloud)",
-      "elo": 992.57,
-      "ci": 14.0,
-      "vendor": null
-    },
-    {
-      "name": "Qwen Image 2.0 (2026-03-03)",
-      "elo": 990.65,
+      "elo": 991.42,
       "ci": 14.0,
       "vendor": null
     },
     {
       "name": "Wan 2.7",
-      "elo": 988.46,
+      "elo": 989.27,
       "ci": 11.0,
       "vendor": null
     },
     {
+      "name": "Qwen Image 2.0 (2026-03-03)",
+      "elo": 989.27,
+      "ci": 14.0,
+      "vendor": null
+    },
+    {
       "name": "Nano Banana (Gemini 2.5 Flash Image)",
-      "elo": 988.18,
+      "elo": 987.46,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Cosmos3-Super-Text2Image",
-      "elo": 987.41,
+      "elo": 986.05,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "Ideogram 4.0 Instant",
-      "elo": 986.92,
-      "ci": 11.0,
-      "vendor": null
-    },
-    {
-      "name": "HunyuanImage 3.0 Instruct",
-      "elo": 985.12,
+      "elo": 985.31,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "FLUX.2 [dev] Flash",
-      "elo": 984.9,
+      "elo": 983.52,
       "ci": 11.0,
       "vendor": null
     },
     {
-      "name": "Ideogram 4.6 (High)",
-      "elo": 984.8,
-      "ci": 13.0,
+      "name": "HunyuanImage 3.0 Instruct",
+      "elo": 983.18,
+      "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Ideogram 4.0 Fast (Quality)",
-      "elo": 983.29,
+      "elo": 982.9,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "Wan 2.7 Pro",
-      "elo": 982.25,
+      "elo": 982.8,
       "ci": 11.0,
       "vendor": null
     },
     {
+      "name": "Ideogram 4.6 (High)",
+      "elo": 982.78,
+      "ci": 13.0,
+      "vendor": null
+    },
+    {
       "name": "HiDream-O1-Image",
-      "elo": 978.67,
+      "elo": 977.5,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "P-Image-Ideogram (Medium)",
-      "elo": 977.91,
+      "elo": 975.56,
       "ci": 13.0,
       "vendor": null
     },
     {
       "name": "Cosmos3-Super-Text2Image-4Step",
-      "elo": 972.71,
+      "elo": 971.89,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "HunyuanImage 3.5 (Preview)",
-      "elo": 972.56,
+      "elo": 970.64,
+      "ci": 11.0,
+      "vendor": null
+    },
+    {
+      "name": "Ideogram 4.0 Fast",
+      "elo": 964.55,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "P-Image-Ideogram (Low)",
-      "elo": 965.49,
+      "elo": 963.75,
       "ci": 13.0,
       "vendor": null
     },
     {
-      "name": "Ideogram 4.0 Fast",
-      "elo": 965.14,
-      "ci": 11.0,
-      "vendor": null
-    },
-    {
       "name": "Qwen Image Plus 2601",
-      "elo": 961.25,
-      "ci": 15.0,
+      "elo": 957.95,
+      "ci": 14.0,
       "vendor": null
     },
     {
       "name": "Recraft V4.1 Flash",
-      "elo": 948.14,
+      "elo": 947.69,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "GPT Image 1 Mini (medium)",
-      "elo": 942.91,
+      "elo": 942.54,
       "ci": 15.0,
       "vendor": null
     },
     {
       "name": "Z-Image Turbo",
-      "elo": 936.85,
+      "elo": 935.53,
       "ci": 11.0,
       "vendor": null
     },
     {
       "name": "HunyuanImage 3.0",
-      "elo": 934.0,
+      "elo": 931.85,
       "ci": 15.0,
       "vendor": null
     },
     {
       "name": "FLUX.2 [klein] 9B",
-      "elo": 931.22,
+      "elo": 931.18,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "FLUX.1 Kontext [max]",
-      "elo": 930.64,
+      "elo": 930.73,
       "ci": 12.0,
       "vendor": null
     },
     {
       "name": "Dreamina 3.1",
-      "elo": 928.35,
+      "elo": 927.96,
       "ci": 15.0,
       "vendor": null
     },
     {
       "name": "FLUX.1 Kontext [pro]",
-      "elo": 926.45,
-      "ci": 16.0,
+      "elo": 926.69,
+      "ci": 15.0,
       "vendor": null
     },
     {
       "name": "Kling Image 3.0 Omni",
-      "elo": 926.13,
+      "elo": 925.73,
       "ci": 15.0,
       "vendor": null
     },
     {
       "name": "ERNIE Image Turbo",
-      "elo": 915.55,
+      "elo": 913.74,
       "ci": 10.0,
       "vendor": null
     },
     {
       "name": "P-Image-Ideogram (Very Low)",
-      "elo": 914.22,
+      "elo": 913.25,
       "ci": 14.0,
       "vendor": null
     },
     {
       "name": "Qwen Image",
-      "elo": 911.0,
-      "ci": 16.0,
-      "vendor": null
-    },
-    {
-      "name": "ADM 3 Cloud (Image)",
-      "elo": 908.73,
+      "elo": 911.08,
       "ci": 15.0,
       "vendor": null
     },
     {
       "name": "ERNIE Image",
-      "elo": 907.94,
+      "elo": 907.58,
       "ci": 10.0,
       "vendor": null
     },
     {
+      "name": "ADM 3 Cloud (Image)",
+      "elo": 907.16,
+      "ci": 14.0,
+      "vendor": null
+    },
+    {
       "name": "Ideogram 3.0",
-      "elo": 905.02,
-      "ci": 16.0,
+      "elo": 901.04,
+      "ci": 15.0,
       "vendor": null
     },
     {
       "name": "Vidu Q2",
-      "elo": 899.14,
+      "elo": 897.79,
       "ci": 15.0,
       "vendor": null
     },
     {
       "name": "Z-Image Base",
-      "elo": 894.24,
-      "ci": 16.0,
+      "elo": 892.08,
+      "ci": 15.0,
       "vendor": null
     },
     {
       "name": "P-Image",
-      "elo": 891.38,
+      "elo": 890.21,
       "ci": 16.0,
       "vendor": null
     },
     {
       "name": "GLM-Image",
-      "elo": 890.9,
+      "elo": 888.09,
       "ci": 16.0,
       "vendor": null
     },
     {
       "name": "Lucid Origin Ultra",
-      "elo": 876.03,
-      "ci": 16.0,
-      "vendor": null
-    },
-    {
-      "name": "FLUX.1 Krea [dev]",
-      "elo": 873.13,
-      "ci": 27.0,
+      "elo": 875.14,
+      "ci": 15.0,
       "vendor": null
     },
     {
       "name": "FLUX1.1 [pro]",
-      "elo": 872.24,
+      "elo": 872.48,
       "ci": 17.0,
       "vendor": null
     },
     {
+      "name": "FLUX.1 Krea [dev]",
+      "elo": 870.55,
+      "ci": 25.0,
+      "vendor": null
+    },
+    {
       "name": "Lucid Origin Fast",
-      "elo": 866.23,
+      "elo": 864.7,
       "ci": 16.0,
       "vendor": null
     },
     {
       "name": "LongCat Image",
-      "elo": 860.89,
-      "ci": 17.0,
-      "vendor": null
-    },
-    {
-      "name": "FLUX1.1 [pro] Ultra",
-      "elo": 855.62,
+      "elo": 860.17,
       "ci": 17.0,
       "vendor": null
     },
     {
       "name": "FIBO",
-      "elo": 854.41,
+      "elo": 856.91,
       "ci": 17.0,
       "vendor": null
     },
     {
-      "name": "Phoenix 0.9 Ultra",
-      "elo": 838.6,
-      "ci": 18.0,
+      "name": "FLUX1.1 [pro] Ultra",
+      "elo": 854.97,
+      "ci": 16.0,
       "vendor": null
     },
     {
       "name": "FLUX.2 [klein] 4B",
-      "elo": 838.11,
+      "elo": 838.92,
       "ci": 12.0,
       "vendor": null
     },
     {
+      "name": "Phoenix 0.9 Ultra",
+      "elo": 837.9,
+      "ci": 17.0,
+      "vendor": null
+    },
+    {
       "name": "Luma Photon",
-      "elo": 838.06,
+      "elo": 835.07,
       "ci": 17.0,
       "vendor": null
     },
     {
       "name": "SRPO",
-      "elo": 835.38,
+      "elo": 833.33,
       "ci": 18.0,
       "vendor": null
     },
     {
       "name": "Phoenix 1.0 Fast",
-      "elo": 825.5,
+      "elo": 822.97,
       "ci": 18.0,
       "vendor": null
     },
     {
       "name": "FIBO Lite",
-      "elo": 815.66,
+      "elo": 816.23,
       "ci": 15.0,
       "vendor": null
     },
     {
       "name": "FLUX.1 [dev]",
-      "elo": 812.84,
-      "ci": 30.0,
+      "elo": 807.57,
+      "ci": 29.0,
       "vendor": null
     },
     {
       "name": "HiDream-O1-Image-Dev",
-      "elo": 805.52,
+      "elo": 806.02,
       "ci": 18.0,
       "vendor": null
     },
     {
       "name": "Luma Photon Flash",
-      "elo": 774.29,
-      "ci": 21.0,
+      "elo": 772.72,
+      "ci": 20.0,
       "vendor": null
     },
     {
       "name": "FLUX.1 [schnell]",
-      "elo": 741.72,
+      "elo": 741.84,
       "ci": 18.0,
       "vendor": null
     },
     {
       "name": "OmniGen V2",
-      "elo": 701.79,
+      "elo": 701.07,
       "ci": 24.0,
       "vendor": null
     },
     {
       "name": "Bagel",
-      "elo": 603.17,
-      "ci": 31.0,
+      "elo": 609.04,
+      "ci": 30.0,
       "vendor": null
     }
   ]
