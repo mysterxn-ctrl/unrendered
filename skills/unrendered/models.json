@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-14",
   "refresh_interval_days": 14,
   "default": {
     "generate": "gpt-image-2.6-sunburst",
@@ -13,27 +13,27 @@
   "ranking": {
     "generate": [
       "gpt-image-2.6-sunburst",
-      "gpt-image-2.5-sunburst",
       "gpt-image-2.6-flare",
-      "mai-image-2.7",
+      "gpt-image-2.5-sunburst",
       "gpt-image-2.5-flare",
+      "nano-banana-3",
+      "mai-image-2.7",
       "gpt-image-2",
       "flux-3-1-image",
       "kling-image-4.0",
       "nano-banana-2.1",
-      "grok-imagine-image-2-0",
       "mai-image-2-6",
+      "grok-imagine-image-2-0",
       "mai-image-2-7-flash",
       "canva-craft",
       "nano-banana-2",
       "seedream-5-5",
       "muse-image",
-      "gpt-image-1-5",
       "mai-image-2-6-flash",
       "mai-image-2-5",
       "nano-banana-pro",
-      "mai-image-2-5-pro",
       "flux-3-image",
+      "mai-image-2-5-pro",
       "nano-banana-2-lite",
       "seedream-5-0-pro",
       "ming-image-0-2-design"
@@ -43,25 +43,25 @@
       "mai-image-2.7",
       "gpt-image-2.6-flare",
       "gpt-image-2.5-sunburst",
+      "nano-banana-3",
       "gpt-image-2.5-flare",
       "kling-image-4.0",
       "mai-image-2-7-flash",
       "flux-3-1-image",
       "seedream-5-5",
       "krea-3",
-      "nano-banana-2.1",
       "mai-image-2-6",
+      "nano-banana-2.1",
       "mai-image-2-6-flash",
       "gpt-image-2",
-      "h3-image",
       "seedream-5-0-pro",
       "h3-image-highspeed",
+      "h3-image",
       "muse-image",
       "nano-banana-2",
       "mai-image-2-5",
       "mai-image-2-5-pro",
       "flux-3-image",
-      "gpt-image-1-5",
       "grok-imagine-image-2-0",
       "nano-banana-pro"
     ]
@@ -85,11 +85,11 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1265.07,
-          "ci95": 14.0,
+          "elo": 1264.47,
+          "ci95": 13.0,
           "config": "max",
           "rank": 1,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1409,
@@ -99,11 +99,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1210.95,
+          "elo": 1212.22,
           "ci95": 13.0,
           "config": "max",
           "rank": 2,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "capabilities": {
@@ -181,11 +181,11 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1227.98,
+          "elo": 1226.59,
           "ci95": 10.0,
           "config": "max",
-          "rank": 2,
-          "date": "2026-12-07"
+          "rank": 3,
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1427,
@@ -195,11 +195,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1202.97,
+          "elo": 1206.43,
           "ci95": 11.0,
           "config": "max",
           "rank": 4,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "settings": {
@@ -234,11 +234,11 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1227.0,
-          "ci95": 12.0,
+          "elo": 1228.04,
+          "ci95": 11.0,
           "config": "max",
-          "rank": 3,
-          "date": "2026-12-07"
+          "rank": 2,
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1384,
@@ -248,11 +248,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1205.72,
-          "ci95": 13.0,
+          "elo": 1207.51,
+          "ci95": 12.0,
           "config": "max",
           "rank": 3,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "settings": {
@@ -289,11 +289,11 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1211.79,
+          "elo": 1211.81,
           "ci95": 10.0,
           "config": "max",
-          "rank": 5,
-          "date": "2026-12-07"
+          "rank": 4,
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1399,
@@ -303,11 +303,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1187.38,
+          "elo": 1189.17,
           "ci95": 10.0,
           "config": "max",
-          "rank": 5,
-          "date": "2026-12-07"
+          "rank": 6,
+          "date": "2026-12-14"
         }
       },
       "settings": {
@@ -338,11 +338,11 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1196.93,
+          "elo": 1198.17,
           "ci95": 11.0,
           "config": "high",
-          "rank": 6,
-          "date": "2026-12-07"
+          "rank": 7,
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1382,
@@ -352,11 +352,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1141.25,
+          "elo": 1144.72,
           "ci95": 12.0,
           "config": "high",
-          "rank": 14,
-          "date": "2026-12-07"
+          "rank": 15,
+          "date": "2026-12-14"
         }
       },
       "settings": {
@@ -392,18 +392,18 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1214.27,
-          "ci95": 13.0,
+          "elo": 1205.62,
+          "ci95": 12.0,
           "config": "",
-          "rank": 4,
-          "date": "2026-12-07"
+          "rank": 6,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1218.16,
-          "ci95": 14.0,
+          "elo": 1218.04,
+          "ci95": 13.0,
           "config": "",
           "rank": 1,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "prompt_dialect": "natural language (verify in vendor docs during onboarding)"
@@ -419,18 +419,18 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1178.51,
+          "elo": 1176.84,
           "ci95": 12.0,
           "config": "",
-          "rank": 8,
-          "date": "2026-12-07"
+          "rank": 9,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1184.39,
+          "elo": 1183.94,
           "ci95": 13.0,
           "config": "",
-          "rank": 6,
-          "date": "2026-12-07"
+          "rank": 7,
+          "date": "2026-12-14"
         }
       }
     },
@@ -446,11 +446,11 @@
       ],
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1172.82,
+          "elo": 1170.73,
           "ci95": 11.0,
           "config": "",
-          "rank": 9,
-          "date": "2026-12-07"
+          "rank": 10,
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1325,
@@ -460,11 +460,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1152.93,
+          "elo": 1151.23,
           "ci95": 12.0,
           "config": "",
-          "rank": 11,
-          "date": "2026-12-07"
+          "rank": 13,
+          "date": "2026-12-14"
         }
       }
     },
@@ -477,11 +477,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1166.39,
+          "elo": 1166.51,
           "ci95": 11.0,
           "config": "",
           "rank": 11,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1331,
@@ -491,11 +491,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1152.25,
+          "elo": 1153.64,
           "ci95": 11.0,
           "config": "",
           "rank": 12,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -509,11 +509,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1167.77,
-          "ci95": 12.0,
+          "elo": 1165.78,
+          "ci95": 11.0,
           "config": "",
-          "rank": 10,
-          "date": "2026-12-07"
+          "rank": 12,
+          "date": "2026-12-14"
         },
         "lmarena_generate_overall": {
           "elo": 1317,
@@ -523,11 +523,11 @@
           "date": "2026-11-02"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1117.26,
+          "elo": 1116.93,
           "ci95": 12.0,
           "config": "",
           "rank": 24,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -541,18 +541,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1160.8,
-          "ci95": 12.0,
+          "elo": 1160.15,
+          "ci95": 11.0,
           "config": "",
-          "rank": 12,
-          "date": "2026-12-07"
+          "rank": 13,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1180.31,
+          "elo": 1180.45,
           "ci95": 13.0,
           "config": "",
-          "rank": 7,
-          "date": "2026-12-07"
+          "rank": 8,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -566,11 +566,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1153.86,
+          "elo": 1153.98,
           "ci95": 12.0,
           "config": "",
-          "rank": 13,
-          "date": "2026-12-07"
+          "rank": 14,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -584,18 +584,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1144.81,
+          "elo": 1144.94,
           "ci95": 10.0,
           "config": "gemini 3.1 flash image",
-          "rank": 14,
-          "date": "2026-12-07"
+          "rank": 15,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1127.65,
+          "elo": 1128.29,
           "ci95": 11.0,
           "config": "gemini 3.1 flash image",
-          "rank": 19,
-          "date": "2026-12-07"
+          "rank": 20,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -609,18 +609,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1132.82,
+          "elo": 1133.13,
           "ci95": 12.0,
           "config": "",
-          "rank": 15,
-          "date": "2026-12-07"
+          "rank": 16,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1158.87,
+          "elo": 1158.1,
           "ci95": 13.0,
           "config": "",
-          "rank": 9,
-          "date": "2026-12-07"
+          "rank": 10,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -634,18 +634,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1126.17,
+          "elo": 1125.21,
           "ci95": 11.0,
           "config": "",
-          "rank": 16,
-          "date": "2026-12-07"
+          "rank": 17,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1131.54,
+          "elo": 1131.03,
           "ci95": 11.0,
           "config": "",
-          "rank": 18,
-          "date": "2026-12-07"
+          "rank": 19,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -684,18 +684,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1122.83,
+          "elo": 1122.34,
           "ci95": 11.0,
           "config": "",
           "rank": 18,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1146.08,
+          "elo": 1147.4,
           "ci95": 12.0,
           "config": "",
-          "rank": 13,
-          "date": "2026-12-07"
+          "rank": 14,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -709,18 +709,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1117.09,
+          "elo": 1116.8,
           "ci95": 10.0,
           "config": "",
           "rank": 19,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1126.19,
+          "elo": 1125.55,
           "ci95": 12.0,
           "config": "",
-          "rank": 20,
-          "date": "2026-12-07"
+          "rank": 21,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -734,18 +734,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1115.61,
+          "elo": 1116.27,
           "ci95": 10.0,
           "config": "gemini 3 pro image",
           "rank": 20,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1113.68,
+          "elo": 1114.7,
           "ci95": 11.0,
           "config": "gemini 3 pro image",
           "rank": 25,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -759,18 +759,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1115.5,
+          "elo": 1114.36,
           "ci95": 9.0,
           "config": "",
-          "rank": 21,
-          "date": "2026-12-07"
+          "rank": 22,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1124.55,
+          "elo": 1124.64,
           "ci95": 11.0,
           "config": "",
-          "rank": 21,
-          "date": "2026-12-07"
+          "rank": 22,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -784,18 +784,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1113.91,
-          "ci95": 12.0,
+          "elo": 1114.61,
+          "ci95": 11.0,
           "config": "",
-          "rank": 22,
-          "date": "2026-12-07"
+          "rank": 21,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1121.36,
-          "ci95": 13.0,
+          "elo": 1121.05,
+          "ci95": 12.0,
           "config": "",
-          "rank": 22,
-          "date": "2026-12-07"
+          "rank": 23,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -809,18 +809,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1109.57,
+          "elo": 1108.09,
           "ci95": 10.0,
           "config": "gemini 3.1 flash lite image",
           "rank": 23,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1053.38,
-          "ci95": 12.0,
+          "elo": 1053.1,
+          "ci95": 11.0,
           "config": "gemini 3.1 flash lite image",
-          "rank": 44,
-          "date": "2026-12-07"
+          "rank": 43,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -834,18 +834,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1102.77,
+          "elo": 1101.38,
           "ci95": 10.0,
           "config": "",
           "rank": 24,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1135.46,
+          "elo": 1136.74,
           "ci95": 12.0,
           "config": "",
           "rank": 16,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -859,18 +859,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1091.39,
+          "elo": 1091.26,
           "ci95": 11.0,
           "config": "",
           "rank": 26,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1093.36,
+          "elo": 1093.17,
           "ci95": 12.0,
           "config": "",
           "rank": 29,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -884,18 +884,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1076.67,
+          "elo": 1076.19,
           "ci95": 11.0,
           "config": "",
           "rank": 27,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1071.46,
+          "elo": 1072.58,
           "ci95": 12.0,
           "config": "",
           "rank": 36,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -909,18 +909,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1069.35,
+          "elo": 1067.37,
           "ci95": 13.0,
           "config": "",
           "rank": 28,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1133.34,
-          "ci95": 15.0,
+          "elo": 1134.59,
+          "ci95": 14.0,
           "config": "",
           "rank": 17,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -934,18 +934,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1066.23,
-          "ci95": 14.0,
+          "elo": 1063.52,
+          "ci95": 13.0,
           "config": "",
           "rank": 29,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1135.72,
-          "ci95": 15.0,
+          "elo": 1132.05,
+          "ci95": 14.0,
           "config": "",
-          "rank": 15,
-          "date": "2026-12-07"
+          "rank": 18,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -959,18 +959,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1057.75,
+          "elo": 1056.43,
           "ci95": 11.0,
           "config": "",
           "rank": 30,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1069.87,
+          "elo": 1068.78,
           "ci95": 12.0,
           "config": "",
           "rank": 37,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -984,18 +984,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1050.34,
+          "elo": 1049.74,
           "ci95": 9.0,
           "config": "",
           "rank": 31,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1098.64,
-          "ci95": 12.0,
+          "elo": 1099.94,
+          "ci95": 11.0,
           "config": "",
           "rank": 27,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1009,18 +1009,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1047.2,
+          "elo": 1045.36,
           "ci95": 11.0,
           "config": "",
           "rank": 32,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1081.15,
+          "elo": 1083.07,
           "ci95": 12.0,
           "config": "",
           "rank": 33,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1034,18 +1034,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1038.02,
+          "elo": 1037.51,
           "ci95": 11.0,
           "config": "",
           "rank": 33,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1067.79,
+          "elo": 1066.26,
           "ci95": 12.0,
           "config": "",
           "rank": 38,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1059,18 +1059,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1037.61,
+          "elo": 1034.64,
           "ci95": 11.0,
           "config": "",
-          "rank": 34,
-          "date": "2026-12-07"
+          "rank": 35,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1087.95,
+          "elo": 1089.11,
           "ci95": 12.0,
           "config": "",
           "rank": 31,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1084,11 +1084,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1035.35,
+          "elo": 1033.67,
           "ci95": 9.0,
           "config": "",
           "rank": 36,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1102,18 +1102,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1035.51,
+          "elo": 1036.02,
           "ci95": 11.0,
           "config": "",
-          "rank": 35,
-          "date": "2026-12-07"
+          "rank": 34,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1093.99,
+          "elo": 1095.42,
           "ci95": 12.0,
           "config": "",
           "rank": 28,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1127,18 +1127,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1032.25,
+          "elo": 1031.17,
           "ci95": 11.0,
           "config": "2026-04-22",
           "rank": 37,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1056.5,
+          "elo": 1054.92,
           "ci95": 14.0,
           "config": "2026-04-22",
-          "rank": 43,
-          "date": "2026-12-07"
+          "rank": 42,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1152,18 +1152,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1030.43,
+          "elo": 1029.48,
           "ci95": 11.0,
           "config": "",
           "rank": 38,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1040.24,
+          "elo": 1040.16,
           "ci95": 12.0,
           "config": "",
-          "rank": 50,
-          "date": "2026-12-07"
+          "rank": 48,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1177,18 +1177,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1025.55,
+          "elo": 1024.04,
           "ci95": 11.0,
           "config": "",
-          "rank": 41,
-          "date": "2026-12-07"
+          "rank": 43,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 994.67,
+          "elo": 997.7,
           "ci95": 15.0,
           "config": "",
-          "rank": 61,
-          "date": "2026-12-07"
+          "rank": 56,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1202,11 +1202,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1023.94,
+          "elo": 1023.78,
           "ci95": 10.0,
           "config": "quality",
           "rank": 44,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1220,11 +1220,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1025.2,
+          "elo": 1025.68,
           "ci95": 10.0,
           "config": "",
-          "rank": 42,
-          "date": "2026-12-07"
+          "rank": 40,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1238,18 +1238,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1025.66,
+          "elo": 1025.95,
           "ci95": 11.0,
           "config": "",
           "rank": 39,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1077.24,
+          "elo": 1078.1,
           "ci95": 12.0,
           "config": "",
           "rank": 34,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1263,18 +1263,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1024.28,
+          "elo": 1025.21,
           "ci95": 11.0,
           "config": "",
-          "rank": 43,
-          "date": "2026-12-07"
+          "rank": 42,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1061.34,
+          "elo": 1061.21,
           "ci95": 12.0,
           "config": "",
-          "rank": 42,
-          "date": "2026-12-07"
+          "rank": 41,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1288,18 +1288,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1021.93,
-          "ci95": 11.000000000000114,
+          "elo": 1021.6,
+          "ci95": 10.999999999999886,
           "config": "",
           "rank": 45,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1076.24,
+          "elo": 1075.35,
           "ci95": 12.0,
           "config": "",
           "rank": 35,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1313,18 +1313,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1025.66,
+          "elo": 1025.54,
           "ci95": 11.0,
           "config": "",
-          "rank": 40,
-          "date": "2026-12-07"
+          "rank": 41,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1043.0,
+          "elo": 1043.11,
           "ci95": 12.0,
           "config": "",
-          "rank": 48,
-          "date": "2026-12-07"
+          "rank": 46,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1338,18 +1338,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1020.3,
+          "elo": 1018.52,
           "ci95": 10.0,
           "config": "",
-          "rank": 46,
-          "date": "2026-12-07"
+          "rank": 48,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1000.49,
+          "elo": 1001.5,
           "ci95": 12.0,
           "config": "",
-          "rank": 58,
-          "date": "2026-12-07"
+          "rank": 54,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1363,11 +1363,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1020.21,
+          "elo": 1019.99,
           "ci95": 10.0,
           "config": "",
-          "rank": 47,
-          "date": "2026-12-07"
+          "rank": 46,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1381,11 +1381,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1019.91,
+          "elo": 1019.13,
           "ci95": 9.000000000000114,
           "config": "",
-          "rank": 48,
-          "date": "2026-12-07"
+          "rank": 47,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1399,11 +1399,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1018.45,
+          "elo": 1018.48,
           "ci95": 11.0,
           "config": "",
           "rank": 49,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1417,18 +1417,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1017.76,
+          "elo": 1016.76,
           "ci95": 11.0,
           "config": "",
-          "rank": 51,
-          "date": "2026-12-07"
+          "rank": 50,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1061.94,
+          "elo": 1061.6,
           "ci95": 12.0,
           "config": "",
-          "rank": 41,
-          "date": "2026-12-07"
+          "rank": 40,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1467,11 +1467,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1015.71,
+          "elo": 1015.19,
           "ci95": 11.0,
           "config": "",
           "rank": 52,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1485,18 +1485,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1015.41,
+          "elo": 1015.65,
           "ci95": 13.000000000000114,
           "config": "high",
-          "rank": 53,
-          "date": "2026-12-07"
+          "rank": 51,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1067.0,
-          "ci95": 14.0,
+          "elo": 1064.77,
+          "ci95": 13.0,
           "config": "high",
           "rank": 39,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1510,11 +1510,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1012.1,
+          "elo": 1012.92,
           "ci95": 9.0,
           "config": "",
-          "rank": 54,
-          "date": "2026-12-07"
+          "rank": 53,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1528,18 +1528,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1003.29,
+          "elo": 1000.93,
           "ci95": 10.0,
           "config": "",
-          "rank": 55,
-          "date": "2026-12-07"
+          "rank": 54,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1006.73,
-          "ci95": 14.0,
+          "elo": 1007.93,
+          "ci95": 13.0,
           "config": "",
-          "rank": 57,
-          "date": "2026-12-07"
+          "rank": 53,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1553,11 +1553,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 999.64,
+          "elo": 999.27,
           "ci95": 9.0,
           "config": "",
-          "rank": 57,
-          "date": "2026-12-07"
+          "rank": 56,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1574,15 +1574,15 @@
           "elo": 1000.0,
           "ci95": 0.0,
           "config": "",
-          "rank": 56,
-          "date": "2026-12-07"
+          "rank": 55,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
           "elo": 1000.0,
           "ci95": 0.0,
           "config": "",
-          "rank": 59,
-          "date": "2026-12-07"
+          "rank": 55,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1596,11 +1596,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 994.35,
+          "elo": 993.66,
           "ci95": 13.0,
           "config": "very high",
-          "rank": 61,
-          "date": "2026-12-07"
+          "rank": 60,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1614,18 +1614,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 996.33,
+          "elo": 996.98,
           "ci95": 11.0,
           "config": "",
-          "rank": 60,
-          "date": "2026-12-07"
+          "rank": 57,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1043.19,
+          "elo": 1043.27,
           "ci95": 12.0,
           "config": "",
-          "rank": 47,
-          "date": "2026-12-07"
+          "rank": 45,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1639,18 +1639,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 997.74,
+          "elo": 996.79,
           "ci95": 11.0,
           "config": "",
           "rank": 58,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1012.81,
-          "ci95": 15.0,
+          "elo": 1013.61,
+          "ci95": 14.999999999999886,
           "config": "",
-          "rank": 53,
-          "date": "2026-12-07"
+          "rank": 50,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1664,11 +1664,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 996.57,
+          "elo": 994.87,
           "ci95": 9.0,
           "config": "agentic",
           "rank": 59,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1707,18 +1707,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 989.27,
+          "elo": 989.72,
           "ci95": 14.0,
           "config": "2026-03-03",
-          "rank": 64,
-          "date": "2026-12-07"
+          "rank": 62,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 967.56,
+          "elo": 970.76,
           "ci95": 15.0,
           "config": "2026-03-03",
-          "rank": 67,
-          "date": "2026-12-07"
+          "rank": 59,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1732,18 +1732,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 989.27,
+          "elo": 989.72,
           "ci95": 11.0,
           "config": "",
-          "rank": 63,
-          "date": "2026-12-07"
+          "rank": 61,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1040.7,
+          "elo": 1041.58,
           "ci95": 12.0,
           "config": "",
-          "rank": 49,
-          "date": "2026-12-07"
+          "rank": 47,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1757,18 +1757,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 987.46,
+          "elo": 985.84,
           "ci95": 11.0,
           "config": "gemini 2.5 flash image",
-          "rank": 65,
-          "date": "2026-12-07"
+          "rank": 63,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 987.33,
-          "ci95": 13.0,
+          "elo": 986.18,
+          "ci95": 12.0,
           "config": "gemini 2.5 flash image",
-          "rank": 63,
-          "date": "2026-12-07"
+          "rank": 57,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1782,18 +1782,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 983.52,
+          "elo": 981.58,
           "ci95": 11.0,
           "config": "",
           "rank": 67,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1007.44,
+          "elo": 1008.8,
           "ci95": 15.0,
           "config": "",
-          "rank": 55,
-          "date": "2026-12-07"
+          "rank": 52,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1832,11 +1832,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 985.31,
+          "elo": 983.22,
           "ci95": 11.0,
           "config": "",
-          "rank": 66,
-          "date": "2026-12-07"
+          "rank": 65,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1850,11 +1850,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 982.9,
+          "elo": 983.38,
           "ci95": 11.0,
           "config": "quality",
-          "rank": 69,
-          "date": "2026-12-07"
+          "rank": 64,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1868,18 +1868,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 982.8,
+          "elo": 981.08,
           "ci95": 11.0,
           "config": "",
-          "rank": 70,
-          "date": "2026-12-07"
+          "rank": 68,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
           "elo": 1052.08,
           "ci95": 12.0,
           "config": "",
-          "rank": 45,
-          "date": "2026-12-07"
+          "rank": 44,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1893,11 +1893,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 977.5,
+          "elo": 978.94,
           "ci95": 10.0,
           "config": "",
-          "rank": 72,
-          "date": "2026-12-07"
+          "rank": 69,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
           "elo": 949.86,
@@ -1918,11 +1918,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 971.89,
+          "elo": 971.01,
           "ci95": 10.0,
           "config": "",
-          "rank": 73,
-          "date": "2026-12-07"
+          "rank": 70,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1936,18 +1936,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 970.64,
+          "elo": 969.02,
           "ci95": 11.0,
           "config": "preview",
-          "rank": 74,
-          "date": "2026-12-07"
+          "rank": 71,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1091.74,
+          "elo": 1091.48,
           "ci95": 12.0,
           "config": "preview",
           "rank": 30,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -1979,11 +1979,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 947.69,
+          "elo": 947.07,
           "ci95": 11.0,
           "config": "",
-          "rank": 76,
-          "date": "2026-12-07"
+          "rank": 72,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2022,11 +2022,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 935.53,
-          "ci95": 11.0,
+          "elo": 934.32,
+          "ci95": 10.0,
           "config": "",
-          "rank": 78,
-          "date": "2026-12-07"
+          "rank": 73,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2040,18 +2040,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 931.18,
+          "elo": 929.43,
           "ci95": 10.0,
           "config": "",
-          "rank": 79,
-          "date": "2026-12-07"
+          "rank": 74,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1011.61,
+          "elo": 1011.73,
           "ci95": 12.0,
           "config": "",
-          "rank": 54,
-          "date": "2026-12-07"
+          "rank": 51,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2176,11 +2176,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 911.08,
+          "elo": 911.05,
           "ci95": 15.0,
           "config": "",
-          "rank": 85,
-          "date": "2026-12-07"
+          "rank": 75,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2212,18 +2212,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 907.16,
+          "elo": 910.64,
           "ci95": 14.0,
           "config": "image",
-          "rank": 87,
-          "date": "2026-12-07"
+          "rank": 76,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1037.93,
+          "elo": 1036.29,
           "ci95": 14.0,
           "config": "image",
-          "rank": 51,
-          "date": "2026-12-07"
+          "rank": 49,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2474,18 +2474,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 838.92,
+          "elo": 835.4,
           "ci95": 12.0,
           "config": "",
-          "rank": 100,
-          "date": "2026-12-07"
+          "rank": 77,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 941.67,
-          "ci95": 15.0,
+          "elo": 938.14,
+          "ci95": 14.0,
           "config": "",
-          "rank": 73,
-          "date": "2026-12-07"
+          "rank": 60,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2589,11 +2589,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 807.57,
-          "ci95": 29.0,
+          "elo": 810.96,
+          "ci95": 26.0,
           "config": "",
-          "rank": 106,
-          "date": "2026-12-07"
+          "rank": 78,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2650,11 +2650,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 741.84,
+          "elo": 739.89,
           "ci95": 18.0,
           "config": "",
-          "rank": 109,
-          "date": "2026-12-07"
+          "rank": 79,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2718,11 +2718,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_edit_overall": {
-          "elo": 1155.42,
-          "ci95": 13.0,
+          "elo": 1155.19,
+          "ci95": 12.0,
           "config": "ultra",
-          "rank": 10,
-          "date": "2026-12-07"
+          "rank": 11,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2736,11 +2736,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_edit_overall": {
-          "elo": 1109.42,
+          "elo": 1108.13,
           "ci95": 12.0,
           "config": "",
           "rank": 26,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -2844,11 +2844,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_edit_overall": {
-          "elo": 982.39,
-          "ci95": 13.0,
+          "elo": 982.13,
+          "ci95": 12.0,
           "config": "",
-          "rank": 66,
-          "date": "2026-12-07"
+          "rank": 58,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -3006,11 +3006,11 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1093.54,
+          "elo": 1093.42,
           "ci95": 12.0,
           "config": "",
           "rank": 25,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -3024,18 +3024,18 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 982.78,
-          "ci95": 13.0,
+          "elo": 982.11,
+          "ci95": 12.0,
           "config": "high",
-          "rank": 71,
-          "date": "2026-12-07"
+          "rank": 66,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1086.01,
-          "ci95": 14.0,
+          "elo": 1088.48,
+          "ci95": 13.0,
           "config": "high",
           "rank": 32,
-          "date": "2026-12-07"
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
@@ -3049,23 +3049,48 @@
       "onboarded": false,
       "benchmarks": {
         "artificial_analysis_generate_overall": {
-          "elo": 1184.67,
+          "elo": 1185.6,
           "ci95": 12.0,
-          "config": "quality",
-          "rank": 7,
-          "date": "2026-12-07"
+          "config": "fast",
+          "rank": 8,
+          "date": "2026-12-14"
         },
         "artificial_analysis_edit_overall": {
-          "elo": 1170.89,
+          "elo": 1170.18,
           "ci95": 13.0,
           "config": "quality",
-          "rank": 8,
-          "date": "2026-12-07"
+          "rank": 9,
+          "date": "2026-12-14"
+        }
+      },
+      "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
+    },
+    {
+      "id": "nano-banana-3",
+      "aliases": [
+        "Nano Banana 3"
+      ],
+      "vendor": null,
+      "onboarded": false,
+      "benchmarks": {
+        "artificial_analysis_generate_overall": {
+          "elo": 1211.56,
+          "ci95": 13.0,
+          "config": "",
+          "rank": 5,
+          "date": "2026-12-14"
+        },
+        "artificial_analysis_edit_overall": {
+          "elo": 1190.08,
+          "ci95": 14.0,
+          "config": "",
+          "rank": 5,
+          "date": "2026-12-14"
         }
       },
       "note": "auto-added from leaderboard; needs onboarding (settings, dialect, capabilities) before first use"
     }
   ],
   "history": [],
-  "last_decided": "2026-12-07"
+  "last_decided": "2026-12-14"
 }
